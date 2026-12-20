@@ -6,5 +6,4 @@ TestQtNewickDisplay is one of [Richèl Bilderbeek's testing tools](https://riche
 
 ## Links
 
-- [Source code](https://github.com/richelbilderbeek/TestQtNewickDisplay)
 - [Richèl Bilderbeek's tools](https://richelbilderbeek.github.io/tools/)
